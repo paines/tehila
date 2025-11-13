@@ -1,0 +1,15 @@
+;;; tehila.egg - CHICKEN 5 egg file for Tehila 3D engine
+
+((synopsis "A 3D engine written in Scheme")
+ (author "Sean Grove")
+ (category graphics)
+ (license "BSD")
+ (version "0.1.0")
+ 
+ (dependencies)
+ 
+ (components
+  (program launcher
+   (source "launcher.scm")))
+ 
+ (test-dependencies))

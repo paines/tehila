@@ -4,10 +4,10 @@
   (gl:End))
 
 (define (translate . args)
-  (apply gl:Translatef args))
+  (apply gl:Translatef (map exact->inexact args)))
 
 (define (rotate . args)
-  (apply gl:Rotatef args))
+  (apply gl:Rotatef (map exact->inexact args)))
 
 ;; (define (vertex? item)
 ;;   (if (and (equal? (length item) 3)

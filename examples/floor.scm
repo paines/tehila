@@ -11,7 +11,7 @@
 (define (draw-floor)
   ;; Texture handles should be assoc lists or something similar,
   ;; it's too tough to remember which texture belong to which handle.
-  (textured-quad (u32vector-ref texture-handles 5)
+  (textured-quad (u32vector-ref texture-handles 0)
                  (vertex -100 -5  100)
                  (vertex  100 -5  100)
                  (vertex  100 -5 -100)

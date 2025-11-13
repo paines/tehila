@@ -1,4 +1,9 @@
-(use posix srfi-1)
+(import (chicken process-context)
+        (chicken pathname)
+        (chicken sort)
+        (chicken file)
+        (chicken file posix)
+        (srfi 1))
 
 (define (usage #!optional exit-code)
   (print (pathname-strip-directory (program-name)) " [ --help ] [ <example-file> ]")

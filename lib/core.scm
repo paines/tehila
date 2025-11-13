@@ -1,9 +1,10 @@
-(require-extension lolevel)
-(require-extension gl)
-(require-extension glu)
-(require-extension glut)
-(require-extension srfi-2)
-(require-extension srfi-4)
+(import (chicken foreign)
+        (chicken time)
+        (chicken io)
+        (chicken locative)
+        gl glu glut
+        (srfi 2)
+        (srfi 4))
 
 ;; Hooks. Load early so they can be overridden anywhere
 (define (pre-main-hook) '())

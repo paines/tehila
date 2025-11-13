@@ -135,8 +135,9 @@
             ;; (camera-debug)
             (#\space . ,(lambda () (returnable-repl)))
             
-            ;; q to quit
-            (#\q . ,(lambda () (exit))))))
+            ;; escape to quit (try both character and numeric representations)
+            (#\escape . ,(lambda () (exit)))
+            (27 . ,(lambda () (exit))))))
     
     ;; execute actions for keys in *keyboard-state*
     (for-each (lambda (key)

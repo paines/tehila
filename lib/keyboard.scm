@@ -1,4 +1,5 @@
-(require-extension srfi-1)
+(import (srfi 1)
+        (chicken format))
 
 ; TODO: Keeping this sorted may be a good idea for performance
 (define *keyboard-state* (list))
@@ -17,7 +18,7 @@
 
 (define (kb:debug-keyboard-state #!optional output-function)
   (let ((f (or output-function *default-debug-function* print)))
-    (f (string-append "*keyboard-state*: "(->string *keyboard-state*)))))
+    (f (string-append "*keyboard-state*: " (sprintf "~s" *keyboard-state*)))))
 
 (define (keyboard key x y)
   (kb:add-key key))
